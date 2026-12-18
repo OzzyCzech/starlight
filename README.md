@@ -129,7 +129,7 @@ Plain links to YouTube auto-render as embedded iframes (`accelerometer; autoplay
 | Name                | Default              | Description |
 |---------------------|----------------------|-------------|
 | `content-path`      | `.`                  | Where in the caller repo content lives |
-| `node-version`      | `25`                 | Node version for `setup-node` |
+| `node-version`      | `26`                 | Node version for `setup-node` |
 | `base`              | _(none)_             | Astro `base` path (e.g. `/my-repo` for project pages) |
 | `starlight-version` | _(pinned in template)_ | Override `@astrojs/starlight` version (e.g. `0.40.1`) |
 | `astro-version`     | _(pinned in template)_ | Override `astro` version (e.g. `^6.3.0`) |
