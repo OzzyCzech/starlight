@@ -23,7 +23,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"astro": "^7.5.2",
 		"prettier": "^3.10.3",
-		"satori": "^0.26.0",
+		"satori": "^0.64.3",
 		"satteri": "^0.9.5",
 		"sharp": "^0.35.6",
 		"tailwindcss": "^4.3.1",
